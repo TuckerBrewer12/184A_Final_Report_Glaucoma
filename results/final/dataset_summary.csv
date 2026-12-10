@@ -1,0 +1,3 @@
+dataset,patients,eyes,tests,forecast_pairs,eyes_ge3_tests,tests_per_eye_median,tests_per_eye_max,followup_yrs_median,followup_yrs_mean,gap_yrs_median,age_first_test_median,md_first_test_median,eyes_with_slope,eyes_worsening,slope_median
+UWHVF,3867,7421,28907,21486,4447,3.0,19,2.485999999999997,3.918460962134483,1.0349000000000004,63.7645,-4.50865384615385,2821,620,-0.16176547759612164
+Indiana,212,329,3651,3322,270,8.0,46,5.768651608487339,8.743472119067382,0.6872005475701606,59.92402464065709,-0.43,213,20,-0.16625083594271128

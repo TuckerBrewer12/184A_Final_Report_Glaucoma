@@ -1,0 +1,8 @@
+numpy>=1.26
+pandas>=2.2
+scikit-learn>=1.5
+torch>=2.3          # torch 2.3+ works with numpy 2. On an Intel Mac (torch stops at 2.2) install "numpy<2" instead.
+matplotlib>=3.8
+jupyter
+nbformat
+openpyxl            # only needed by src/ to read the raw Indiana .xlsx files

@@ -1,0 +1,32 @@
+{
+ "0": {
+  "epochs_run": 49,
+  "best_epoch": 39,
+  "val_MAE": 2.8357605934143066
+ },
+ "1": {
+  "epochs_run": 45,
+  "best_epoch": 35,
+  "val_MAE": 2.8704168796539307
+ },
+ "2": {
+  "epochs_run": 38,
+  "best_epoch": 28,
+  "val_MAE": 2.9056754112243652
+ },
+ "3": {
+  "epochs_run": 36,
+  "best_epoch": 26,
+  "val_MAE": 2.8178319931030273
+ },
+ "4": {
+  "epochs_run": 44,
+  "best_epoch": 34,
+  "val_MAE": 2.644216299057007
+ },
+ "final": {
+  "epochs_run": 49,
+  "best_epoch": 39,
+  "val_MAE": 2.8244056701660156
+ }
+}
